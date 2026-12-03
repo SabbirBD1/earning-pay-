@@ -30,7 +30,7 @@ from telegram.ext import (
 
 # ============== BOT CONFIG ==============
 
-BOT_TOKEN = "9051978123:AAGBvi0bRUsHjkZRlRCuJtntfYmzRRjV8tY"
+BOT_TOKEN = "8880465521:AAESdBfGZ6pvvj6rDpgTubKQuQPcNodIHhI"
 
 OWNER_ID = 8289191009
 
